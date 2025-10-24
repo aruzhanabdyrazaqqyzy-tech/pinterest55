@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pinterest</title>
+  <style>
+  body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #fff;
+    min-height: 100vh;
+  }
+   header{
+      display: flex;
+      flex-direction: row;
+      gap:20px;
+   }
+   input {
+      margin-top: 15px;
+      width: 1100px;
+      height: 30px;
+      background-color: rgb(213, 213, 213);
+      border: none;
+      border-radius: 7px;
+      padding-left: 10px;
+      font-size: 14px;
+      margin-left: 100px;
+   }
+
+   .full {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+   }
+    .avatar {
+      width: 60px;
+      height: 60px;
+      margin-bottom: -23px ;
+    }
+
+    .pinterest {
+      margin-top: -50px;
+    }
+
+    .photos {
+      column-count: 5;
+      column-gap: 15px;
+      padding: 20px 60px;
+      margin-top: -660px; 
+      width: 1250px;
+    }
+
+    .photo {
+      margin-bottom: 15px;
+      border-radius: 16px; 
+      overflow: hidden;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+      background: #fff;
+      transition: transform 0.2s ease;
+    }
+
+    .photo:hover {
+      transform: scale(1.03);
+    }
+
+    .photo img {
+      width: 100%;
+      display: block;
+      height: auto;
+    }
+  </style>
+</head>
+
+<body>
+    <header>
+       <input type="text" placeholder="search">
+    <img class="avatar" src="photo3.png" style="width:90px; height: 60px;">
+  </header>
+      <img class="pinterest" src="photo.png" alt="" style="width: 60px;">
+
+  <div class="photos">
+    <div class="photo"><img src="foto1.jpeg" alt=""></div>
+    <div class="photo"><img src="foto2.jpeg" alt=""></div>
+    <div class="photo"><img src="foto3.jpeg" alt=""></div>
+    <div class="photo"><img src="foto4.jpeg" alt=""></div>
+    <div class="photo"><img src="foto5.jpeg" alt=""></div>
+    <div class="photo"><img src="foto6.jpeg" alt=""></div>
+    <div class="photo"><img src="foto7.jpeg" alt=""></div>
+    <div class="photo"><img src="foto8.jpeg" alt=""></div>
+    <div class="photo"><img src="foto9.jpeg" alt=""></div>
+    <div class="photo"><img src="foto10.jpeg" alt=""></div>
+    <div class="photo"><img src="foto11.jpeg" alt=""></div>
+    <div class="photo"><img src="foto12.jpeg" alt=""></div>
+    <div class="photo"><img src="foto13.jpeg" alt=""></div>
+    <div class="photo"><img src="foto14.jpeg" alt=""></div>
+    <div class="photo"><img src="foto15.jpeg" alt=""></div>
+    <div class="photo"><img src="foto16.jpeg" alt=""></div>
+    <div class="photo"><img src="foto17.jpeg" alt=""></div>
+    <div class="photo"><img src="foto18.jpeg" alt=""></div>
+    <div class="photo"><img src="foto19.jpeg" alt=""></div>
+    <div class="photo"><img src="foto20.jpeg" alt=""></div>
+  </div>
+
+</body>
+</html>
